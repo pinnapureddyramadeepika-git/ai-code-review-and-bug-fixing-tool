@@ -1,0 +1,7 @@
+﻿fastapi
+uvicorn
+groq
+bandit
+pydantic
+python-dotenv
+python-multipart
